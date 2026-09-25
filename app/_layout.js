@@ -7,6 +7,7 @@ export default function RootLayout() {
         <Stack.Screen name="index"
         ScreenOptions={{ HeaderShown: false }}/>
         <Stack.Screen name="Register" options={{title:'Criar conta'}}/>
-        </Stack>
+        <Stack.Screen name="app" options={{headerShown:false}}/>
+    </Stack>
     );
 }

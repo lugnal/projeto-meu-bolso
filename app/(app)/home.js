@@ -9,7 +9,7 @@ import {
   
 } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
-import { useRouter } from "expo-router";
+import { router } from "expo-router";
 
 export default function Home() {
   const transacoes = [

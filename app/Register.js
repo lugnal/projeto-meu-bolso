@@ -35,7 +35,11 @@ export default function Register() {
                 router.replace('/'); // defina a rota certa aqui
             } else {
                 Alert.alert('Sucesso', 'Cadastro realizado, confirme seu e-mail');
+                console.log('cadastro realizado');
                 router.replace('/');
+
+                
+
             }
         } finally {
             setLoading(false);
