@@ -6,7 +6,7 @@ export default function AppInput({label, error, ...props}) {
     <View style={styles.container}>
         {label && <Text style={styles.label}>{label}</Text>}
         <TextInput style={[styles.input,error&&styles.errorInput]} placeholderTextColor={COLORS.muted}{...props}/>
-        {error && <Text>{error}</Text>}
+        {error && <Text style={styles.label}>{error}</Text>}
     </View>
  );
 }

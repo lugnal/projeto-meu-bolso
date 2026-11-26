@@ -37,7 +37,7 @@ const key = process.env.EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
 
 console.log("================================");
 console.log("SUPABASE URL:", url);
-console.log("SUPABASE KEY:", key ? "CARREGADA" : "NÃO CARREGADA");
+console.log("SUPABASE KEY:", key ? "CARREGADA" : "NÃO CAREGADA");
 console.log("================================");
 
 export const supabase = createClient(url, key, {
